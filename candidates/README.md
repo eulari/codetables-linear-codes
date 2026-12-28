@@ -2,11 +2,11 @@
 
 New codes are published here as soon as they are found, before all checks are done. When the remaining checks are complete they move to `codes/` (the main list) and are submitted to codetables.de. If a candidate turns out to be wrong, it is removed with the reason given in the commit message.
 
-For every candidate: the search program enumerated all codewords twice on a GPU; a second, separately written GPU program recomputed the minimum distance and the number of minimum-weight codewords. Not yet done for any candidate: a GAP or Magma run, and a check against Chen's database and other public collections of new codes. Column "BZ (CPU)" is a Brouwer-Zimmermann-type CPU program, limited to one hour per code. "Table" is the codetables.de lower bound when last checked (2026-12-27 UTC). Times are UTC. Field conventions for GF(8) and GF(9) are written at the top of each file.
+For every candidate: the search program enumerated all codewords twice on a GPU; a second, separately written GPU program recomputed the minimum distance and the number of minimum-weight codewords. Not yet done for any candidate: a GAP or Magma run, and a check against Chen's database and other public collections of new codes. Column "BZ (CPU)" is a Brouwer-Zimmermann-type CPU program, limited to one hour per code. "Table" is the codetables.de lower bound when last checked (2026-12-28 UTC). Times are UTC. Field conventions for GF(8) and GF(9) are written at the top of each file.
 
 | Code | Found (UTC) | Table | Min-weight codewords | Second program | BZ (CPU) | Collision check | Note |
 |---|---|---|---|---|---|---|---|
-| [127,15,84] over GF(8) ([file](q8_n127_k15_d84.magma)) | 2026-12-23 21:07 | 83 | 13860 | agrees | agrees | not done |  |
+| [127,15,84] over GF(8) ([file](q8_n127_k15_d84.magma)) | 2026-12-23 21:07 | 83 | 13860 | agrees | agrees | not done | also follows from [128,15,85] over GF(8) by puncturing |
 | [86,15,52] over GF(8) ([file](q8_n86_k15_d52.magma)) | 2026-12-23 21:18 | 51 | 8232 | agrees | not finished within 1 hour | not done |  |
 | [105,15,68] over GF(9) ([file](q9_n105_k15_d68.magma)) | 2026-12-23 21:53 | 67 | 8680 | agrees | not finished within 1 hour | not done |  |
 | [65,17,33] over GF(7) ([file](q7_n65_k17_d33.magma)) | 2026-12-24 00:27 | 32 | 5568 | agrees | agrees | not done |  |
@@ -26,3 +26,4 @@ For every candidate: the search program enumerated all codewords twice on a GPU;
 | [92,17,52] over GF(7) ([file](q7_n92_k17_d52.magma)) | 2026-12-26 22:44 | 51 | 3348 | agrees | not finished within 1 hour | not done |  |
 | [115,15,75] over GF(8) ([file](q8_n115_k15_d75.magma)) | 2026-12-27 02:30 | 74 | 20083 | agrees | agrees | not done |  |
 | [124,21,66] over GF(5) ([file](q5_n124_k21_d66.magma)) | 2026-12-27 10:10 | 65 | 7068 | agrees | not finished within 1 hour | not done |  |
+| [128,15,85] over GF(8) ([file](q8_n128_k15_d85.magma)) | 2026-12-28 13:50 | 84 | 17199 | agrees | not run | not done |  |

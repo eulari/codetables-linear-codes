@@ -1,6 +1,6 @@
 {
  "title": "Candidate codes (not yet fully checked)",
- "count": 20,
+ "count": 21,
  "codes": [
   {
    "id": "q8_n127_k15_d84",
@@ -12,7 +12,7 @@
    "found_utc": "2026-12-23T21:07Z",
    "table_lower_bound_last_checked": 83,
    "table_upper_bound": 98,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q8_n127_k15_d84.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 84, 13860 codewords of minimum weight",
@@ -22,7 +22,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": "q8_n128_k15_d85",
+   "note": "also follows from [128,15,85] over GF(8) by puncturing"
   },
   {
    "id": "q8_n86_k15_d52",
@@ -34,7 +35,7 @@
    "found_utc": "2026-12-23T21:18Z",
    "table_lower_bound_last_checked": 51,
    "table_upper_bound": 63,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q8_n86_k15_d52.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 52, 8232 codewords of minimum weight",
@@ -44,7 +45,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q9_n105_k15_d68",
@@ -56,7 +58,7 @@
    "found_utc": "2026-12-23T21:53Z",
    "table_lower_bound_last_checked": 67,
    "table_upper_bound": 81,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q9_n105_k15_d68.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 68, 8680 codewords of minimum weight",
@@ -66,7 +68,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q7_n65_k17_d33",
@@ -78,7 +81,7 @@
    "found_utc": "2026-12-24T00:27Z",
    "table_lower_bound_last_checked": 32,
    "table_upper_bound": 42,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q7_n65_k17_d33.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 33, 5568 codewords of minimum weight",
@@ -88,7 +91,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q5_n75_k21_d33",
@@ -100,7 +104,7 @@
    "found_utc": "2026-12-24T03:02Z",
    "table_lower_bound_last_checked": 32,
    "table_upper_bound": 44,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q5_n75_k21_d33.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 33, 2496 codewords of minimum weight",
@@ -110,7 +114,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q5_n89_k21_d42",
@@ -122,7 +127,7 @@
    "found_utc": "2026-12-24T06:08Z",
    "table_lower_bound_last_checked": 41,
    "table_upper_bound": 54,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q5_n89_k21_d42.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 42, 2596 codewords of minimum weight",
@@ -132,7 +137,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": "q5_n88_k21_d42"
+   "follows_from": "q5_n88_k21_d42",
+   "note": "also follows from [88,21,42] over GF(5) by adding a zero coordinate"
   },
   {
    "id": "q7_n65_k18_d32",
@@ -144,7 +150,7 @@
    "found_utc": "2026-12-24T11:39Z",
    "table_lower_bound_last_checked": 31,
    "table_upper_bound": 41,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q7_n65_k18_d32.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 32, 5328 codewords of minimum weight",
@@ -154,7 +160,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q5_n93_k21_d45",
@@ -166,7 +173,7 @@
    "found_utc": "2026-12-24T18:03Z",
    "table_lower_bound_last_checked": 44,
    "table_upper_bound": 57,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q5_n93_k21_d45.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 45, 4464 codewords of minimum weight",
@@ -176,7 +183,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q5_n88_k20_d43",
@@ -188,7 +196,7 @@
    "found_utc": "2026-12-24T21:25Z",
    "table_lower_bound_last_checked": 42,
    "table_upper_bound": 54,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q5_n88_k20_d43.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 43, 8096 codewords of minimum weight",
@@ -198,7 +206,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q5_n88_k21_d42",
@@ -210,7 +219,7 @@
    "found_utc": "2026-12-24T23:38Z",
    "table_lower_bound_last_checked": 41,
    "table_upper_bound": 54,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q5_n88_k21_d42.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 42, 7744 codewords of minimum weight",
@@ -220,7 +229,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q9_n124_k15_d83",
@@ -232,7 +242,7 @@
    "found_utc": "2026-12-25T01:28Z",
    "table_lower_bound_last_checked": 82,
    "table_upper_bound": 98,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q9_n124_k15_d83.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 83, 7936 codewords of minimum weight",
@@ -242,7 +252,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q7_n50_k18_d22",
@@ -254,7 +265,7 @@
    "found_utc": "2026-12-25T04:50Z",
    "table_lower_bound_last_checked": 21,
    "table_upper_bound": 28,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q7_n50_k18_d22.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 22, 9864 codewords of minimum weight",
@@ -264,7 +275,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q7_n77_k17_d42",
@@ -276,7 +288,7 @@
    "found_utc": "2026-12-25T10:28Z",
    "table_lower_bound_last_checked": 41,
    "table_upper_bound": 52,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q7_n77_k17_d42.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 42, 9462 codewords of minimum weight",
@@ -286,7 +298,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q7_n69_k17_d36",
@@ -298,7 +311,7 @@
    "found_utc": "2026-12-25T13:03Z",
    "table_lower_bound_last_checked": 35,
    "table_upper_bound": 45,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q7_n69_k17_d36.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 36, 5916 codewords of minimum weight",
@@ -308,7 +321,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q8_n85_k16_d50",
@@ -320,7 +334,7 @@
    "found_utc": "2026-12-25T17:59Z",
    "table_lower_bound_last_checked": 49,
    "table_upper_bound": 61,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q8_n85_k16_d50.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 50, 8820 codewords of minimum weight",
@@ -330,7 +344,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q5_n98_k20_d49",
@@ -342,7 +357,7 @@
    "found_utc": "2026-12-26T11:09Z",
    "table_lower_bound_last_checked": 48,
    "table_upper_bound": 62,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q5_n98_k20_d49.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 49, 4136 codewords of minimum weight",
@@ -352,7 +367,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q7_n38_k17_d15",
@@ -364,7 +380,7 @@
    "found_utc": "2026-12-26T21:43Z",
    "table_lower_bound_last_checked": 14,
    "table_upper_bound": 18,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q7_n38_k17_d15.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 15, 13806 codewords of minimum weight",
@@ -374,7 +390,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q7_n92_k17_d52",
@@ -386,7 +403,7 @@
    "found_utc": "2026-12-26T22:44Z",
    "table_lower_bound_last_checked": 51,
    "table_upper_bound": 64,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q7_n92_k17_d52.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 52, 3348 codewords of minimum weight",
@@ -396,7 +413,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q8_n115_k15_d75",
@@ -408,7 +426,7 @@
    "found_utc": "2026-12-27T02:30Z",
    "table_lower_bound_last_checked": 74,
    "table_upper_bound": 88,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q8_n115_k15_d75.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 75, 20083 codewords of minimum weight",
@@ -418,7 +436,8 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
   },
   {
    "id": "q5_n124_k21_d66",
@@ -430,7 +449,7 @@
    "found_utc": "2026-12-27T10:10Z",
    "table_lower_bound_last_checked": 65,
    "table_upper_bound": 82,
-   "table_checked_utc": "2026-12-27",
+   "table_checked_utc": "2026-12-28",
    "magma_file": "candidates/q5_n124_k21_d66.magma",
    "status": {
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 66, 7068 codewords of minimum weight",
@@ -440,7 +459,31 @@
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
    },
-   "follows_from": null
+   "follows_from": null,
+   "note": ""
+  },
+  {
+   "id": "q8_n128_k15_d85",
+   "q": 8,
+   "n": 128,
+   "k": 15,
+   "d": 85,
+   "min_weight_codewords": 17199,
+   "found_utc": "2026-12-28T13:50Z",
+   "table_lower_bound_last_checked": 84,
+   "table_upper_bound": 99,
+   "table_checked_utc": "2026-12-28",
+   "magma_file": "candidates/q8_n128_k15_d85.magma",
+   "status": {
+    "search_program": "full enumeration of all codewords, run twice (GPU): d = 85, 17199 codewords of minimum weight",
+    "independent_recomputation": "done: separately written GPU full enumeration (no shared code) gives d = 85 and 17199 codewords of minimum weight",
+    "bz_cpu": "not run",
+    "gap_magma": "not run",
+    "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
+    "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
+   },
+   "follows_from": null,
+   "note": ""
   }
  ]
 }
