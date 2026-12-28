@@ -8,3 +8,4 @@ For every candidate: the search program enumerated all codewords twice on a GPU;
 |---|---|---|---|---|---|---|---|
 | [79,15,43] over GF(5) ([file](q5_n79_k15_d43.magma)) | 2026-12-28 20:10 | 42 | 4836 | agrees | agrees | not done |  |
 | [99,17,54] over GF(5) ([file](q5_n99_k17_d54.magma)) | 2026-12-28 21:39 | 53 | 5016 | agrees | agrees | not done |  |
+| [79,19,38] over GF(5) ([file](q5_n79_k19_d38.magma)) | 2026-12-28 23:37 | 37 | 7020 | agrees | agrees | not done |  |
