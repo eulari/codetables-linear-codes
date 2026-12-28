@@ -1,0 +1,41 @@
+{
+ "title": "Candidate codes (not yet fully checked)",
+ "count": 0,
+ "moved_to_codes": {
+  "date": "2026-12-29",
+  "ids": [
+   "q5_n88_k20_d43",
+   "q5_n98_k20_d49",
+   "q5_n75_k21_d33",
+   "q5_n88_k21_d42",
+   "q5_n93_k21_d45",
+   "q5_n124_k21_d66",
+   "q7_n38_k17_d15",
+   "q7_n65_k17_d33",
+   "q7_n69_k17_d36",
+   "q7_n77_k17_d42",
+   "q7_n92_k17_d52",
+   "q7_n50_k18_d22",
+   "q7_n65_k18_d32",
+   "q8_n86_k15_d52",
+   "q8_n115_k15_d75",
+   "q8_n128_k15_d85",
+   "q8_n85_k16_d50",
+   "q9_n105_k15_d68",
+   "q9_n124_k15_d83"
+  ]
+ },
+ "not_listed_separately": [
+  {
+   "id": "q5_n89_k21_d42",
+   "follows_from": "q5_n88_k21_d42",
+   "note": "[89,21,42] over GF(5) follows from [88,21,42] by adding a zero coordinate"
+  },
+  {
+   "id": "q8_n127_k15_d84",
+   "follows_from": "q8_n128_k15_d85",
+   "note": "[127,15,84] over GF(8) follows from [128,15,85] by puncturing"
+  }
+ ],
+ "codes": []
+}
