@@ -7,3 +7,4 @@ For every candidate: the search program enumerated all codewords twice on a GPU;
 | Code | Found (UTC) | Table | Min-weight codewords | Second program | BZ (CPU) | Collision check | Note |
 |---|---|---|---|---|---|---|---|
 | [79,15,43] over GF(5) ([file](q5_n79_k15_d43.magma)) | 2026-12-28 20:10 | 42 | 4836 | agrees | agrees | not done |  |
+| [99,17,54] over GF(5) ([file](q5_n99_k17_d54.magma)) | 2026-12-28 21:39 | 53 | 5016 | agrees | agrees | not done |  |
