@@ -1,6 +1,6 @@
 {
  "title": "Candidate codes (not yet fully checked)",
- "count": 6,
+ "count": 7,
  "codes": [
   {
    "id": "q5_n79_k15_d43",
@@ -133,6 +133,29 @@
     "search_program": "full enumeration of all codewords, run twice (GPU): d = 45, 4400 codewords of minimum weight",
     "independent_recomputation": "done: separately written GPU full enumeration (no shared code) gives d = 45 and 4400 codewords of minimum weight",
     "bz_cpu": "d = 45, agrees",
+    "gap_magma": "not run",
+    "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
+    "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
+   },
+   "follows_from": null,
+   "note": ""
+  },
+  {
+   "id": "q5_n78_k17_d40",
+   "q": 5,
+   "n": 78,
+   "k": 17,
+   "d": 40,
+   "min_weight_codewords": 8112,
+   "found_utc": "2026-12-29T07:47Z",
+   "table_lower_bound_last_checked": 39,
+   "table_upper_bound": 49,
+   "table_checked_utc": "2026-12-29",
+   "magma_file": "candidates/q5_n78_k17_d40.magma",
+   "status": {
+    "search_program": "full enumeration of all codewords, run twice (GPU): d = 40, 8112 codewords of minimum weight",
+    "independent_recomputation": "done: separately written GPU full enumeration (no shared code) gives d = 40 and 8112 codewords of minimum weight",
+    "bz_cpu": "d = 40, agrees",
     "gap_magma": "not run",
     "collision_check": "not done yet (Chen's database, other public collections, codetables.de update page)",
     "own_earlier_codes": "checked: does not follow from any code in codes/ or from my earlier submissions"
